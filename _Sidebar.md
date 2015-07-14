@@ -1,9 +1,8 @@
 # Contents
-* [Dates with `On.Month`](#onmonth)
-* [Dates with `someTime.Ago`](#some-time-ago)
-* [Dates with `someTime.FromNow`](#some-time-from-now)
-* [Spans with `someTime.Span`](#date-and-time-span)
+* [Create date with `On.Month`](#onmonth)
+* [Create date with `someTime.Ago`](#some-time-ago)
+* [Create date with `someTime.FromNow`](#some-time-from-now)
+* [Create span with `someTime.Span`](#date-and-time-span)
 * [Adjusting time](#adjusting-time)
-* [Check weekdays](#checking-for-weekends-or-weekdays)
-* [Date range](#ranges-of-dates)
+* [Checking Weekdays](#checking-for-weekends-or-weekdays)
 
