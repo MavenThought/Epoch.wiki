@@ -1,8 +1,8 @@
 # Contents
-* [Create specific date](#onmonth)
-* [Create date in the past](#some-time-ago)
-* [Create date in the future](#some-time-from-now)
-* [Create span with `someTime.Span`](#date-and-time-span)
+* [Create a specific date](#onmonth)
+* [Create a date in the past](#some-time-ago)
+* [Create a date in the future](#some-time-from-now)
+* [Create a span](#date-and-time-span)
 * [Adjusting time](#adjusting-time)
 * [Checking Weekdays](#checking-for-weekends-or-weekdays)
 
